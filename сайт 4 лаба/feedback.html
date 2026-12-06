@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Обратная связь образовательного сайта «Код информации».">
+    <meta name="keywords" content="информатика, код информации, обратная связь, обучение">
+
+    <title>Обратная связь — Код информации</title>
+
+    <link rel="icon" href="Images/logo.svg" type="image/svg+xml">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            <img src="Images/logo.svg" alt="Логотип сайта" width="48" height="48">
+            <span>Код информации</span>
+        </a>
+
+        <nav class="navigation">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="learning.html">Обучение</a></li>
+                <li><a href="laboratory.html">Лаборатория</a></li>
+                <li><a href="selfcheck.html">Самопроверка</a></li>
+                <li><a href="feedback.html" aria-current="page">Обратная связь</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="page-heading">
+
+            <p class="section-label">ОБРАТНАЯ СВЯЗЬ</p>
+
+            <h1>Есть вопрос или предложение?</h1>
+
+            <p>
+                Расскажите, что было непонятно или как можно улучшить ресурс.
+            </p>
+
+        </section>
+
+        <div class="feedback-card">
+
+            <form id="feedback-form" method="post">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="name">Имя</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Например, Анна"
+                            required
+                        >
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="email">Электронная почта</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="name@example.ru"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="subject">Тема</label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        placeholder="Вопрос по учебному материалу"
+                        required
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="message">Сообщение</label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        placeholder="Напиши своё сообщение..."
+                        required
+                    ></textarea>
+
+                </div>
+
+                <button type="submit" class="button-primary">
+                    Отправить сообщение
+                </button>
+
+            </form>
+
+        </div>
+
+        <p class="feedback-note">
+            Ответим на указанный адрес электронной почты.
+        </p>
+
+        <dialog id="feedback-success">
+
+            <h2>Спасибо за обратную связь!</h2>
+
+            <form method="dialog">
+
+                <button type="submit" class="button-secondary">
+                    Понятно
+                </button>
+
+            </form>
+
+        </dialog>
+
+    </main>
+
+    <footer class="footer">
+
+        <p>Код информации · Информатика для 7–9 классов</p>
+
+    </footer>
+
+</body>
+</html>
