@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Интерактивная лаборатория по кодированию информации для учащихся 7–9 классов.">
+    <meta name="keywords" content="информатика, тренажёры, двоичный код, RGB, кодирование информации">
+    <title>Код информации — Лаборатория</title>
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+
+    <header class="header">
+
+        <a class="logo" href="index.html">
+            <img src="Images/logo.svg" alt="Логотип" width="50" height="50">
+            <span>Код информации</span>
+        </a>
+
+        <nav class="navigation" aria-label="Основное меню">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="learning.html">Обучение</a></li>
+                <li><a href="laboratory.html" aria-current="page">Лаборатория</a></li>
+                <li><a href="selfcheck.html">Самопроверка</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- Заголовок страницы -->
+
+        <section class="page-heading">
+
+            <h1>Интерактивная лаборатория</h1>
+
+            <p>
+                Исследуй цифровую информацию,
+                экспериментируй и применяй знания на практике.
+            </p>
+
+            <nav class="laboratory-navigation"
+                 aria-label="Выбор тренажёра">
+                <ul>
+                    <li><a href="#binary">Двоичный тренажёр</a></li>
+                    <li><a href="#rgb">Лаборатория RGB</a></li>
+                </ul>
+            </nav>
+
+        </section>
+
+        <!-- Двоичный тренажёр -->
+
+        <section class="laboratory-section" id="binary">
+
+            <p class="section-label">ЛАБОРАТОРИЯ / 01</p>
+
+            <h2>Собери число из битов</h2>
+
+            <p>
+                Переключай биты и наблюдай,
+                как изменяется десятичное число.
+            </p>
+
+            <article class="binary-trainer">
+
+                <h3>Создай число 13</h3>
+
+                <p>
+                    Включи нужные разряды,
+                    чтобы сумма их весов стала равна 13.
+                </p>
+
+                <fieldset class="bit-grid">
+
+                    <legend>Двоичные разряды</legend>
+
+                    <div class="bit">
+                        <span>128</span>
+                        <button type="button" data-weight="128">0</button>
+                    </div>
+
+                    <div class="bit">
+                        <span>64</span>
+                        <button type="button" data-weight="64">0</button>
+                    </div>
+
+                    <div class="bit">
+                        <span>32</span>
+                        <button type="button" data-weight="32">0</button>
+                    </div>
+
+                    <div class="bit">
+                        <span>16</span>
+                        <button type="button" data-weight="16">0</button>
+                    </div>
+
+                    <div class="bit">
+                        <span>8</span>
+                        <button type="button" data-weight="8">1</button>
+                    </div>
+
+                    <div class="bit">
+                        <span>4</span>
+                        <button type="button" data-weight="4">0</button>
+                    </div>
+
+                    <div class="bit">
+                        <span>2</span>
+                        <button type="button" data-weight="2">1</button>
+                    </div>
+
+                    <div class="bit">
+                        <span>1</span>
+                        <button type="button" data-weight="1">0</button>
+                    </div>
+
+                </fieldset>
+
+                <div class="binary-result">
+
+                    <p>
+                        <strong>
+                            00001010<sub>2</sub>
+                            = 10<sub>10</sub>
+                        </strong>
+                    </p>
+
+                    <p>Вес включённых разрядов: 8 + 2 = 10</p>
+
+                </div>
+
+                <button class="button button-primary"
+                        type="button"
+                        id="check-binary">
+                    Проверить число
+                </button>
+
+                <p id="binary-feedback" aria-live="polite"></p>
+
+            </article>
+
+            <aside class="hint">
+
+                <h3>Каждый разряд имеет свой вес</h3>
+
+                <p>
+                    Начинай справа: 1, 2, 4, 8, 16…
+                    Чтобы получить число, сложи веса всех единиц.
+                </p>
+
+            </aside>
+
+            <a class="button button-secondary"
+               href="selfcheck.html">
+                Перейти к самопроверке
+            </a>
+
+        </section>
+
+        <!-- RGB-тренажёр -->
+
+        <section class="laboratory-section" id="rgb">
+
+            <a href="index.html">← На главную</a>
+
+            <p class="section-label">ЛАБОРАТОРИЯ / 02</p>
+
+            <h2>Лаборатория RGB</h2>
+
+            <p>
+                Кодирование изображений / Цветовая модель RGB
+            </p>
+
+            <div class="task-progress">
+
+                <label for="rgb-progress">Задание 1 из 3</label>
+
+                <progress id="rgb-progress"
+                          value="0" max="3">
+                    0 из 3
+                </progress>
+
+            </div>
+
+            <div class="rgb-layout">
+
+                <!-- Левая карточка -->
+
+                <article class="rgb-target">
+
+                    <p class="section-label">ЗАДАНИЕ 01 / 03</p>
+
+                    <h3>Воссоздай цвет</h3>
+
+                    <p>
+                        Перед тобой образец.
+                        Настрой каналы RGB так,
+                        чтобы получить точно такой же цвет.
+                    </p>
+
+                    <figure>
+
+                        <div class="target-color"
+                             role="img"
+                             aria-label="Целевой фиолетовый цвет">
+                        </div>
+
+                        <figcaption>Целевой цвет</figcaption>
+
+                    </figure>
+
+                    <p>
+                        Подсказка: красный — 121,
+                        зелёный — 89.
+                    </p>
+
+                </article>
+
+                <!-- Правая карточка -->
+
+                <article class="rgb-controls">
+
+                    <h3>Твой цвет</h3>
+
+                    <figure>
+
+                        <div class="current-color"
+                             id="current-color"
+                             role="img"
+                             aria-label="Текущий цвет">
+                        </div>
+
+                        <figcaption id="color-code">
+                            RGB (100, 90, 180) · #645AB4
+                        </figcaption>
+
+                    </figure>
+
+                    <div class="color-channel">
+
+                        <label for="red">
+                            R · Красный
+                        </label>
+
+                        <output for="red" id="red-value">100</output>
+
+                        <input type="range"
+                               id="red"
+                               min="0"
+                               max="255"
+                               value="100">
+
+                        <span>0</span>
+                        <span>255</span>
+
+                    </div>
+
+                    <div class="color-channel">
+
+                        <label for="green">
+                            G · Зелёный
+                        </label>
+
+                        <output for="green" id="green-value">90</output>
+
+                        <input type="range"
+                               id="green"
+                               min="0"
+                               max="255"
+                               value="90">
+
+                        <span>0</span>
+                        <span>255</span>
+
+                    </div>
+
+                    <div class="color-channel">
+
+                        <label for="blue">
+                            B · Синий
+                        </label>
+
+                        <output for="blue" id="blue-value">180</output>
+
+                        <input type="range"
+                               id="blue"
+                               min="0"
+                               max="255"
+                               value="180">
+
+                        <span>0</span>
+                        <span>255</span>
+
+                    </div>
+
+                    <button class="button button-primary"
+                            type="button"
+                            id="check-color">
+                        Проверить цвет
+                    </button>
+
+                    <p id="rgb-feedback" aria-live="polite"></p>
+
+                </article>
+
+            </div>
+
+            <!-- Пояснение -->
+
+            <aside class="hint">
+
+                <h3>Почему это работает?</h3>
+
+                <p>
+                    RGB — аддитивная модель цвета.
+                    Каждый канал принимает значение от 0 до 255.
+                    Чем выше значение, тем ярче
+                    соответствующий цветовой канал.
+                </p>
+
+            </aside>
+
+        </section>
+
+        <!-- Всплывающее окно -->
+
+        <dialog class="modal" id="feedback-modal">
+
+            <h2>Пока не совпадает</h2>
+
+            <p>
+                Попробуй изменить значения
+                цветовых каналов и проверь ответ ещё раз.
+            </p>
+
+            <form method="dialog">
+                <button class="button button-secondary">
+                    Попробовать ещё
+                </button>
+            </form>
+
+        </dialog>
+
+    </main>
+
+    <!-- Подвал сайта -->
+
+    <footer class="footer">
+
+        <h2>Код информации</h2>
+
+        <p>Образовательный ресурс по информатике · 7–9 классы</p>
+
+        <p>Учись. Экспериментируй. Проверяй себя.</p>
+
+    </footer>
+
+</body>
+</html>

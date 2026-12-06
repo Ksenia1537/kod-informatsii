@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Самопроверка знаний по кодированию информации для учащихся 7–9 классов.">
+    <meta name="keywords" content="информатика, самопроверка, тестирование, кодирование информации">
+    <title>Код информации — Самопроверка</title>
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+
+    <header class="header">
+
+        <a class="logo" href="index.html">
+            <img src="Images/logo.svg" alt="Логотип" width="50" height="50">
+            <span>Код информации</span>
+        </a>
+
+        <nav class="navigation" aria-label="Основное меню">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="learning.html">Обучение</a></li>
+                <li><a href="laboratory.html">Лаборатория</a></li>
+                <li><a href="selfcheck.html" aria-current="page">Самопроверка</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- Заголовок страницы -->
+
+        <section class="page-heading">
+
+            <p class="section-label">САМОПРОВЕРКА / 01</p>
+
+            <h1>Проверь свои знания</h1>
+
+            <p>
+                Прочитай вопрос и выбери
+                один вариант ответа.
+            </p>
+
+        </section>
+
+        <!-- Индикатор прогресса -->
+
+        <section class="quiz-progress">
+
+            <h2>Прогресс выполнения</h2>
+
+            <p id="question-counter">Вопрос 1 из 5</p>
+
+            <progress id="quiz-progress"
+                      value="0"
+                      max="5"
+                      aria-label="Прогресс выполнения заданий">
+                0%
+            </progress>
+
+            <p id="progress-text">0% пройдено</p>
+
+        </section>
+
+        <!-- Карточка задания -->
+
+        <div class="quiz-card">
+
+            <form id="quiz-form">
+
+                <fieldset class="question">
+
+                    <legend>
+                        Сколько бит содержится в одном байте?
+                    </legend>
+
+                    <div class="answer-option">
+                        <label>
+                            <input type="radio"
+                                   name="answer"
+                                   value="2">
+                            2 бита
+                        </label>
+                    </div>
+
+                    <div class="answer-option">
+                        <label>
+                            <input type="radio"
+                                   name="answer"
+                                   value="4">
+                            4 бита
+                        </label>
+                    </div>
+
+                    <div class="answer-option">
+                        <label>
+                            <input type="radio"
+                                   name="answer"
+                                   value="8">
+                            8 бит
+                        </label>
+                    </div>
+
+                    <div class="answer-option">
+                        <label>
+                            <input type="radio"
+                                   name="answer"
+                                   value="16">
+                            16 бит
+                        </label>
+                    </div>
+
+                </fieldset>
+
+                <button class="button button-primary"
+                        type="button"
+                        id="check-answer">
+                    Проверить ответ
+                </button>
+
+                <p class="answer-feedback"
+                   id="answer-feedback"
+                   aria-live="polite">
+                </p>
+
+                <button class="button button-secondary"
+                        type="button"
+                        id="next-question">
+                    Следующее задание
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- Экран результатов -->
+
+        <section class="quiz-results"
+                 id="quiz-results"
+                 hidden>
+
+            <p class="section-label">
+                САМОПРОВЕРКА / РЕЗУЛЬТАТ
+            </p>
+
+            <h2>Отличный старт!</h2>
+
+            <p>Ты завершил самопроверку.</p>
+
+            <article class="result-card">
+
+                <p class="result-score" id="result-score">
+                    4 из 5
+                </p>
+
+                <h3 id="result-percent">
+                    80% правильных ответов
+                </h3>
+
+                <p id="result-recommendation">
+                    Повтори тему измерения информации
+                    и попробуй пройти задания ещё раз.
+                </p>
+
+                <a class="button button-primary"
+                   href="learning.html">
+                    Повторить теорию
+                </a>
+
+                <a class="button button-secondary"
+                   href="selfcheck.html">
+                    Пройти ещё раз
+                </a>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- Подвал сайта -->
+
+    <footer class="footer">
+
+        <h2>Код информации</h2>
+
+        <p>
+            Образовательный ресурс по информатике · 7–9 классы
+        </p>
+
+        <p>Учись. Экспериментируй. Проверяй себя.</p>
+
+    </footer>
+
+</body>
+</html>
