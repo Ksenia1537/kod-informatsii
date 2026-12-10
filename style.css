@@ -1,0 +1,625 @@
+/* Основные цвета сайта */
+:root {
+    --primary: #7959CF;
+    --text: #302B49;
+    --lavender: #E8DFF9;
+    --blue: #D6E8FA;
+    --background: #F8F9FD;
+    --white: #FFFFFF;
+}
+
+/* Общие стили */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 30px;
+}
+
+h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+h2 {
+    font-size: 28px;
+    margin: 15px 0;
+}
+
+h3 {
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+p {
+    margin: 10px 0;
+}
+
+a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+figure {
+    margin: 0;
+}
+
+/* Шапка сайта */
+header {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 25px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header > a,
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text);
+    font-size: 22px;
+    font-weight: bold;
+}
+
+header img {
+    width: 45px;
+    height: 45px;
+}
+
+/* Навигационное меню */
+header nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+header nav a {
+    display: block;
+    padding: 10px 16px;
+    border-radius: 10px;
+    background-color: var(--lavender);
+    color: var(--primary);
+    font-weight: bold;
+}
+
+header nav a:hover,
+header nav a[aria-current="page"] {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+/* Кнопки */
+.button,
+button {
+    display: inline-block;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.button-primary,
+button {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+.button-secondary {
+    background-color: var(--lavender);
+    color: var(--primary);
+}
+
+.button:hover,
+button:hover {
+    opacity: 0.85;
+}
+
+/* Главная страница */
+.hero {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 35px;
+    padding: 30px;
+    border-radius: 20px;
+    background: linear-gradient(
+        120deg,
+        #E8DFF9,
+        #E4E1FA,
+        #D6E8FA
+    );
+}
+
+.hero-label,
+.module-number {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.hero-content p {
+    margin-bottom: 20px;
+}
+
+.color-preview {
+    padding: 20px;
+    background-color: #F0E9FA;
+    border-radius: 18px;
+}
+
+.color-preview h2 {
+    font-size: 18px;
+}
+
+.color-sample {
+    height: 110px;
+    border-radius: 12px;
+    background: linear-gradient(
+        90deg,
+        #7959CF,
+        #87B9EF
+    );
+}
+
+/* Учебные модули */
+.modules {
+    margin: 30px 0;
+}
+
+.modules-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.module-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+    background-color: var(--white);
+    border-radius: 16px;
+}
+
+.module-card h3 {
+    font-size: 20px;
+}
+
+.module-types {
+    font-size: 13px;
+    color: #77718B;
+}
+
+.module-card .button {
+    margin-top: auto;
+}
+
+.laboratory-preview {
+    margin-top: 30px;
+    padding: 25px;
+    background-color: var(--lavender);
+    border-radius: 18px;
+}
+
+/* Страница обучения */
+.lesson-layout {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 30px;
+    align-items: start;
+    margin-top: 25px;
+}
+
+.lesson-sidebar {
+    background-color: var(--lavender);
+    padding: 20px;
+    border-radius: 16px;
+}
+
+.lesson-sidebar h2 {
+    font-size: 20px;
+}
+
+.lesson-sidebar ol {
+    padding-left: 25px;
+}
+
+.lesson-sidebar li {
+    margin: 10px 0;
+}
+
+.coding-example {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.symbol-card,
+.code-card {
+    flex: 1;
+    padding: 22px;
+    border-radius: 16px;
+}
+
+.symbol-card {
+    background-color: var(--blue);
+}
+
+.code-card {
+    background-color: var(--lavender);
+}
+
+.symbol-card strong,
+.code-card strong {
+    color: var(--primary);
+    font-size: 30px;
+}
+
+.coding-example figcaption {
+    width: 100%;
+}
+
+.remember,
+.hint {
+    margin: 25px 0;
+    padding: 20px;
+    background-color: var(--blue);
+    border-radius: 16px;
+}
+
+/* Страница лаборатории */
+.page-heading {
+    margin-bottom: 25px;
+}
+
+.laboratory-navigation ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+.laboratory-navigation a {
+    display: block;
+    background-color: var(--lavender);
+    padding: 10px 16px;
+    border-radius: 10px;
+}
+
+.laboratory-section {
+    margin: 35px 0;
+}
+
+.binary-trainer {
+    padding: 25px;
+    background-color: var(--white);
+    border-radius: 18px;
+}
+
+.bit-grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 12px;
+    border: none;
+    padding: 0;
+    margin: 25px 0;
+}
+
+.bit-grid legend {
+    margin-bottom: 15px;
+}
+
+.bit {
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    background-color: var(--lavender);
+    border-radius: 15px;
+}
+
+.bit span {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.bit button {
+    background-color: transparent;
+    color: var(--primary);
+    font-size: 32px;
+    padding: 10px;
+}
+
+.bit button[data-weight="8"],
+.bit button[data-weight="2"] {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+.binary-result {
+    font-size: 24px;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.binary-result p {
+    font-size: 15px;
+    color: var(--text);
+}
+
+/* RGB-лаборатория */
+.rgb-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.rgb-target {
+    background-color: var(--lavender);
+    padding: 25px;
+    border-radius: 18px;
+}
+
+.rgb-controls {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 18px;
+}
+
+.target-color,
+.current-color {
+    height: 110px;
+    margin: 15px 0;
+    border-radius: 12px;
+}
+
+.target-color {
+    background-color: #7959CF;
+}
+
+#current-color {
+    background-color: rgb(100, 90, 180);
+}
+
+.color-channel {
+    margin: 20px 0;
+}
+
+.color-channel output {
+    float: right;
+}
+
+input[type="range"] {
+    width: 100%;
+    cursor: pointer;
+}
+
+#red {
+    accent-color: #E65353;
+}
+
+#green {
+    accent-color: #45A68A;
+}
+
+#blue {
+    accent-color: #548FE0;
+}
+
+progress {
+    width: 100%;
+    height: 12px;
+    accent-color: var(--primary);
+}
+
+.task-progress {
+    max-width: 300px;
+    margin: 25px 0;
+}
+
+/* Страница самопроверки */
+.quiz-progress,
+.quiz-card {
+    padding: 25px;
+    background-color: var(--white);
+    border-radius: 18px;
+    margin-bottom: 25px;
+}
+
+.question {
+    border: none;
+    padding: 0;
+    margin: 0 0 20px;
+}
+
+.question legend {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.answer-option {
+    margin: 10px 0;
+    border-radius: 10px;
+}
+
+.answer-option label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.answer-option label:hover,
+.answer-option label:focus-within {
+    background-color: var(--lavender);
+}
+
+input[type="radio"] {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--primary);
+}
+
+/* Результаты самопроверки */
+.result-card {
+    padding: 30px;
+    background-color: var(--lavender);
+    border-radius: 18px;
+}
+
+.result-score {
+    color: var(--primary);
+    font-size: 52px;
+    font-weight: bold;
+}
+
+/* Страница обратной связи */
+.feedback-card {
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 18px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #DCD5EB;
+    border-radius: 10px;
+    background-color: var(--background);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 16px;
+}
+
+textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid var(--primary);
+}
+
+.feedback-note {
+    font-size: 14px;
+    color: #77718B;
+}
+
+/* Всплывающие окна */
+dialog {
+    max-width: 450px;
+    padding: 30px;
+    border: none;
+    border-radius: 18px;
+    background-color: var(--white);
+    color: var(--text);
+}
+
+dialog::backdrop {
+    background-color: rgba(48, 43, 73, 0.4);
+}
+
+/* Подвал сайта */
+footer {
+    max-width: 1200px;
+    margin: 30px auto 0;
+    padding: 25px 30px;
+    font-size: 14px;
+    color: #77718B;
+    border-top: 1px solid #E8DFF9;
+}
+
+footer strong {
+    color: var(--text);
+}
+
+/* Адаптация под небольшие экраны */
+@media (max-width: 900px) {
+    .modules-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .bit-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    main,
+    header,
+    footer {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .hero,
+    .modules-grid,
+    .lesson-layout,
+    .rgb-layout,
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .bit-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    header nav a {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+}
