@@ -24,7 +24,12 @@
             <img src="Images/logo.svg" alt="Логотип" width="50" height="50">
             <span>Код информации</span>
         </a>
-
+<button class="mobile-menu" type="button"
+        aria-expanded="false"
+        onclick="this.setAttribute('aria-expanded',
+        this.getAttribute('aria-expanded') === 'false' ? 'true' : 'false')">
+    Меню
+</button>
         <nav class="navigation" aria-label="Основное меню">
             <ul>
                 <li><a href="index.html" aria-current="page">Главная</a></li>

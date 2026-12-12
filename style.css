@@ -919,3 +919,86 @@ fieldset {
         transition: none !important;
     }
 }
+/* Мобильное меню */
+
+header > .mobile-menu {
+    display: none;
+}
+
+/* Шапка для планшетов */
+
+@media (min-width: 651px) and (max-width: 900px) {
+
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    header nav {
+        width: auto;
+    }
+
+    header nav ul {
+        gap: 6px;
+    }
+
+    header nav a {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .color-preview {
+        max-width: 100%;
+    }
+}
+
+/* Шапка для телефонов */
+
+@media (max-width: 650px) {
+
+    header {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        gap: 10px;
+    }
+
+    header > a {
+        justify-content: flex-start;
+        font-size: 16px;
+        gap: 8px;
+    }
+
+    header img {
+        width: 32px;
+        flex-shrink: 0;
+    }
+
+    header > .mobile-menu {
+        display: block;
+        width: auto;
+        padding: 10px 14px;
+        font-size: 14px;
+        font-weight: bold;
+    }
+
+    header > nav {
+        grid-column: 1 / -1;
+        width: 100%;
+        min-width: 0;
+    }
+
+    header > .mobile-menu[aria-expanded="false"] + nav {
+        display: none;
+    }
+}
+@media (max-width: 650px) {
+    header > a,
+    header > a.logo {
+        justify-content: flex-start;
+        justify-self: start;
+        text-align: left;
+        width: auto;
+    }
+}
