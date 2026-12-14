@@ -7,36 +7,62 @@
     <meta name="keywords" content="информатика, код информации, обратная связь, обучение">
     <title>Обратная связь — Код информации</title>
     <link rel="icon" href="Images/logo.svg" type="image/svg+xml">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="style.css">
 </head>
-
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 <body>
 
-    <header class="header">
+    <header class="header navbar navbar-expand-lg container">
 
-        <a href="index.html" class="logo">
-            <img src="Images/logo.svg" alt="Логотип сайта" width="48" height="48">
-            <span>Код информации</span>
-        </a>
-<button class="mobile-menu" type="button"
-        aria-expanded="false"
-        onclick="this.setAttribute('aria-expanded',
-        this.getAttribute('aria-expanded') === 'false' ? 'true' : 'false')">
-    Меню
-</button>
-        <nav class="navigation">
-            <ul>
-                <li><a href="index.html">Главная</a></li>
-                <li><a href="learning.html">Обучение</a></li>
-                <li><a href="laboratory.html">Лаборатория</a></li>
-                <li><a href="selfcheck.html">Самопроверка</a></li>
-                <li><a href="feedback.html" aria-current="page">Обратная связь</a></li>
-            </ul>
-        </nav>
+    <a class="logo navbar-brand" href="index.html">
+        <img src="Images/logo.svg" alt="Логотип" width="50" height="50">
+        <span>Код информации</span>
+    </a>
 
-    </header>
+    <button class="navbar-toggler mobile-menu"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavigation"
+            aria-controls="mainNavigation"
+            aria-expanded="false"
+            aria-label="Открыть меню">
+        Меню
+    </button>
 
-    <main>
+    <nav class="navigation collapse navbar-collapse"
+         id="mainNavigation"
+         aria-label="Основное меню">
+
+        <ul class="navbar-nav ms-lg-auto">
+
+            <li class="nav-item">
+                <a class="nav-link" href="index.html">Главная</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="learning.html">Обучение</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="laboratory.html">Лаборатория</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="selfcheck.html">Самопроверка</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link active" href="feedback.html" aria-current="page">Обратная связь</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+    <main class="container">
 
         <section class="page-heading">
 
@@ -50,18 +76,19 @@
 
         </section>
 
-        <div class="feedback-card">
+        <div class="feedback-card card">
 
             <form id="feedback-form" method="post">
 
-                <div class="form-row">
+                <div class="form-row row d-flex gap-0 g-3 mx-0">
 
-                    <div class="form-group">
+                    <div class="form-group col-12 col-md-6">
 
-                        <label for="name">Имя</label>
+                        <label class="form-label" for="name">Имя</label>
 
                         <input
-                            type="text"
+    class="form-control"
+    type="text"
                             id="name"
                             name="name"
                             placeholder="Например, Анна"
@@ -70,12 +97,12 @@
 
                     </div>
 
-                    <div class="form-group">
-
-                        <label for="email">Электронная почта</label>
+                    <div class="form-group col-12 col-md-6">
+                        <label class="form-label" for="email">Электронная почта</label>
 
                         <input
-                            type="email"
+    class="form-control"
+    type="email"
                             id="email"
                             name="email"
                             placeholder="name@example.ru"
@@ -88,7 +115,7 @@
 
                 <div class="form-group">
 
-                    <label for="subject">Тема</label>
+                    <label class="form-label" for="subject">Тема</label>
 
                     <input
                         type="text"
@@ -102,7 +129,7 @@
 
                 <div class="form-group">
 
-                    <label for="message">Сообщение</label>
+                    <label class="form-label" for="message">Сообщение</label>
 
                     <textarea
                         id="message"
@@ -114,7 +141,9 @@
 
                 </div>
 
-                <button type="submit" class="button-primary">
+                <button type="submit" class="button-primary btn btn-primary">
+
+
                     Отправить сообщение
                 </button>
 
@@ -132,7 +161,7 @@
 
             <form method="dialog">
 
-                <button type="submit" class="button-secondary">
+                <button type="submit" class="button-secondary btn btn-secondary">
                     Понятно
                 </button>
 
